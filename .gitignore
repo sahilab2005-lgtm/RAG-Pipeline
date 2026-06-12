@@ -1,18 +1,15 @@
-# Python
+# Virtual environment
+.venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
-*.sqlite3
 
-# Virtual environments
-venv/
-.env
-
-# IDE
+# IDE settings
 .vscode/
 .idea/
 
-# Qdrant data
+# Qdrant local storage
 qdrant_storage/
-.venv/
